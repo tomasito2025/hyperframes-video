@@ -1,0 +1,15 @@
+{
+  "name": "hyperframes-project",
+  "version": "1.0.0",
+  "description": "Proyecto HyperFrames para renderizado de videos",
+  "scripts": {
+    "preview": "npx hyperframes preview",
+    "render": "npx hyperframes render",
+    "render:all": "npx hyperframes render --all --output renders/",
+    "lint": "npx hyperframes lint",
+    "check": "npx hyperframes check"
+  },
+  "dependencies": {
+    "hyperframes": "latest"
+  }
+}
